@@ -1,0 +1,21 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "dev_appserver",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "/Users/zhongshenyou/Documents/Code/webrtc_server/google-cloud-sdk/bin/dev_appserver.py",
+            "console": "integratedTerminal",
+            "python": "/Users/zhongshenyou/.pyenv/shims/python",
+            "args": [
+                "--host=127.0.0.1",
+                "--port=8080",
+                "/Users/zhongshenyou/Documents/Code/webrtc_server/apprtc/out/app_engine"
+            ]
+        },
+    ]
+}
